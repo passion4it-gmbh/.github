@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "passion4it org defaults: one grouped PR per week, majors on request",
+  "description": "passion4it org defaults: one grouped non-major PR per week, one PR per major",
   "extends": [
     "config:recommended",
     "group:allNonMajor",
@@ -14,11 +14,6 @@
       "description": "Supply-chain cooldown, at least pnpm 11's own 1-day default",
       "matchDatasources": ["npm"],
       "minimumReleaseAge": "3 days"
-    },
-    {
-      "description": "Majors wait for a tick on the Dependency Dashboard",
-      "matchUpdateTypes": ["major"],
-      "dependencyDashboardApproval": true
     }
   ]
 }
