@@ -1,0 +1,6 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Client sites built from passionfruit: org defaults, with FloggeP4IT owning the update PRs",
+  "extends": ["local>passion4it-gmbh/.github:renovate-config"],
+  "assignees": ["FloggeP4IT"]
+}
